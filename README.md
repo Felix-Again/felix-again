@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi there 👋 I'm Antonio Félix
 
-<!--
-**Felix-Again/felix-again** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an undergraduate on Eletrical Engineering at the [Escola Politécnica of the University of São Paulo](https://www.poli.usp.br/). I have a passion for low-level programming, software architecture and systems development<br/>
+### Tech Stack & Tools
 
-Here are some ideas to get you started:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm Working On
+* **[DMG-01 Emulator](https://github.com/felix-again/little-emulator):** A Game Boy emulator built from scratch purely using C++. Currently focusing on GPU implementation. CPU is fully implemented.<br/>
+
+### My GitHub History
+<a href="https://github.com/anuraghazra/github-readme-stats">
+  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=felix-again&theme=tokyonight" />
+</a>
+<a href="https://github.com/anuraghazra/convoychat">
+  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=felix-again&langs_count=8&card_width=320&theme=tokyonight" />
+</a>
+
+### Connect with me
+* **Linkedin:** [Antonio Félix](https://www.linkedin.com/in/antoniofelixabreu/)
