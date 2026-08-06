@@ -13,12 +13,14 @@ I am an undergraduate on Eletrical Engineering at the [Escola Politécnica of th
 * **[DMG-01 Emulator](https://github.com/felix-again/little-emulator):** A Game Boy emulator built from scratch purely using C++. Currently focusing on GPU implementation. CPU is fully implemented.<br/>
 
 ### My GitHub History
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=felix-again&theme=tokyonight" />
-</a>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=felix-again&langs_count=8&card_width=320&theme=tokyonight" />
-</a>
+<p align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api?username=felix-again&theme=tokyonight" />
+  </a>
+  <a href="https://github.com/anuraghazra/convoychat">
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=felix-again&langs_count=8&card_width=320&theme=tokyonight" />
+  </a>
+</p>
 
 ### Connect with me
 * **Linkedin:** [Antonio Félix](https://www.linkedin.com/in/antoniofelixabreu/)
