@@ -11,6 +11,8 @@ I am an undergraduate on Eletrical Engineering at the [Escola Politécnica of th
 
 ### What I'm Working On
 * **[DMG-01 Emulator](https://github.com/felix-again/little-emulator):** A Game Boy emulator built from scratch purely using C++. Currently focusing on GPU implementation. CPU is fully implemented.<br/>
+* **[Machine Learning](https://github.com/felix-again/machine-learning):** A simple machine learning algorithm built in C++ with an available example on how to use. <br/>
+* **[Raycaster](https://github.com/felix-again/cpp_raycaster):** A Raycasting program built in C++ with SDL3 to study raycasting. <br/>
 
 ### My GitHub History
 <p align="center">
